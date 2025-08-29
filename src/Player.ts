@@ -7,10 +7,10 @@ type PlayerState = 'stopped' | 'playing' | 'paused';
 export class Player {
   private playlist: Playlist;
   private state: PlayerState = 'stopped';
-  private history: string[] = []; [cite: 44]
-  private loop: boolean = false; [cite: 12]
-  private shuffle: boolean = false; [cite: 12]
-  private shuffleOrder: number[] = []; [cite: 29]
+  private history: string[] = [];
+  private loop: boolean = false; 
+  private shuffle: boolean = false; 
+  private shuffleOrder: number[] = []; 
 
   constructor(playlist: Playlist) {
     this.playlist = playlist;
@@ -67,7 +67,7 @@ export class Player {
       this.playlist.next();
       console.log("Avançando para o próximo vídeo...");
       this.play();
-    } else if (this.loop) { [cite: 39]
+    } else if (this.loop) { 
       console.log("Fim da playlist. Reiniciando em modo loop...");
       this.playlist.setCurrentIndex(0);
       this.play();
@@ -89,12 +89,12 @@ export class Player {
      }
   }
 
-  setLoop(on: boolean): void { [cite: 12]
+  setLoop(on: boolean): void { 
     this.loop = on;
     console.log(`Modo Loop ${on ? 'ativado' : 'desativado'}.`);
   }
 
-  setShuffle(on: boolean): void { [cite: 12]
+  setShuffle(on: boolean): void {
     this.shuffle = on;
     if (on) {
       this.generateShuffleOrder();
@@ -105,7 +105,7 @@ export class Player {
   }
 
   getHistory(): string[] {
-    return [...this.history]; // Retorna uma cópia para proteger o original [cite: 45]
+    return [...this.history]; // Retorna uma cópia para proteger o original
   }
 
   private getCurrentVideo(): Video | undefined {
@@ -116,7 +116,7 @@ export class Player {
     return this.playlist.getCurrent();
   }
 
-  private generateShuffleOrder(): void { [cite: 40]
+  private generateShuffleOrder(): void { 
     const len = this.playlist.getPlaylistLength();
     this.shuffleOrder = Array.from(Array(len).keys());
     // Algoritmo Fisher-Yates para embaralhar

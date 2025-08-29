@@ -3,19 +3,19 @@
 import { Video } from "./Video";
 
 export class Playlist {
-  private videos: Video[] = []; [cite: 25]
-  private currentIndex: number = 0; [cite: 25]
+  private videos: Video[] = []; 
+  private currentIndex: number = 0; 
 
-  add(video: Video): void { [cite: 26]
+  add(video: Video): void { 
     this.videos.push(video);
     console.log(`[${video.title}] adicionado à playlist.`);
   }
 
-  remove(id: number): void { [cite: 26]
+  remove(id: number): void { 
     this.videos = this.videos.filter(video => video.id !== id);
   }
 
-  getCurrent(): Video | undefined { [cite: 26]
+  getCurrent(): Video | undefined { 
     return this.videos[this.currentIndex];
   }
 
@@ -45,11 +45,11 @@ export class Playlist {
     return this.videos[index];
   }
 
-  hasNext(): boolean { [cite: 26]
+  hasNext(): boolean { 
     return this.currentIndex < this.videos.length - 1;
   }
 
-  hasPrevious(): boolean { [cite: 26]
+  hasPrevious(): boolean { 
     return this.currentIndex > 0;
   }
 }

@@ -10,8 +10,8 @@ import { Player } from "./Player";
 console.log("--- Criando Mídia ---");
 const video1 = new Video(1, "TypeScript Básico", "DevFlix", 300);
 const video2 = new Video(2, "POO em TypeScript", "DevFlix", 450);
-const anuncio1 = new AdVideo(3, "Compre o Super-Curso", 15, "CursoVenda", 5); [cite: 49]
-const live1 = new LiveStream(4, "Live de Programação", "CoderLive"); [cite: 50]
+const anuncio1 = new AdVideo(3, "Compre o Super-Curso", 15, "CursoVenda", 5);
+const live1 = new LiveStream(4, "Live de Programação", "CoderLive");
 const video3 = new Video(5, "Design Patterns", "DevFlix", 600);
 
 // 2. Criar playlist e adicionar vídeos
@@ -38,14 +38,14 @@ player.next(); // Vai para o próximo vídeo
 player.previous(); // Volta para o vídeo anterior [cite: 50]
 
 console.log("\n--- Modo Shuffle ---");
-player.setShuffle(true); [cite: 51]
+player.setShuffle(true); 
 player.play(0); // Toca o primeiro da nova ordem aleatória
 
 player.next();
 player.next();
 
 console.log("\n--- Modo Shuffle + Loop ---");
-player.setLoop(true); [cite: 51]
+player.setLoop(true); 
 player.next();
 player.next();
 player.next(); // Deve recomeçar a ordem aleatória

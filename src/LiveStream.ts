@@ -3,8 +3,8 @@
 import { Video } from "./Video";
 
 export class LiveStream extends Video {
-  private concurrentViewers: number; [cite: 36]
-  readonly isLive: boolean = true; [cite: 36]
+  private concurrentViewers: number; 
+  readonly isLive: boolean = true; 
 
   constructor(id: number, title: string, author: string) {
     // Lives não têm duração fixa, então podemos passar 0 ou Infinity 

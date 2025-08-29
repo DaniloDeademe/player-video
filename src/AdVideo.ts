@@ -3,8 +3,8 @@
 import { Video } from "./Video";
 
 export class AdVideo extends Video {
-  private advertiser: string; [cite: 34]
-  private skippableAfterSeconds: number; [cite: 34]
+  private advertiser: string;
+  private skippableAfterSeconds: number;
 
   constructor(id: number, title: string, duration: number, advertiser: string, skippableAfter: number) {
     // 'super' chama o construtor da classe pai (Video)
@@ -13,7 +13,7 @@ export class AdVideo extends Video {
     this.skippableAfterSeconds = skippableAfter;
   }
 
-  // Polimorfismo: o método play() se comporta de forma diferente [cite: 35]
+  // Polimorfismo: o método play() se comporta de forma diferente 
   override play(): void {
     console.log(`[ANÚNCIO] ${this.title} de ${this.advertiser} ▶️ Reproduzindo...`);
     console.log(`(Pode ser pulado em ${this.skippableAfterSeconds} segundos)`);
